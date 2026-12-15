@@ -2,19 +2,19 @@
 	{
 		"name": "Tadami: AnimeSama",
 		"pkg": "com.sf.tadami.extension.fr.animesama",
-		"apk": "tadami-fr.animesama-v1.6.38.apk",
+		"apk": "tadami-fr.animesama-v1.6.39.apk",
 		"lang": "fr",
-		"code": 38,
-		"version": "1.6.38",
-		"sha256": "ee450ec7a07ee2c49b9ea8480128c3ed705b277be6b7b3b695133b53b1540b43",
-		"size": 222310,
+		"code": 39,
+		"version": "1.6.39",
+		"sha256": "b6e223b16290b99f7974cd2b199ffb941ea3c479e0192bc8e7e3287a05a96243",
+		"size": 223026,
 		"sources": [
 			{
 				"name": "AnimeSama",
 				"lang": "fr",
 				"id": "2",
 				"baseUrl": "https://anime-sama.tv",
-				"versionId": 38
+				"versionId": 39
 			}
 		]
 	},
